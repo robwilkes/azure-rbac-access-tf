@@ -25,6 +25,7 @@ locals {
     "Key Vault Administrator"                 = "kvadmin"
     "Key Vault Secrets User"                  = "kvsecretsuser"
     "AI Administrator"                        = "aiadmin"
+    "AI Reader"                               = "aireader"
     "Billing Administrator"                   = "billingadmin"
     "License Administrator"                   = "licenseadmin"
     "Windows 365 Administrator"               = "win365admin"
